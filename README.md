@@ -9,10 +9,11 @@ upgrades to make each day with the maintenance slots available. The
 service in each `stage-N/` folder is a complete, buildable service for
 that stage, extending the folder before it.
 
-No human wrote the service code. A band of four coding-agent seats in
-BAND Desktop planned, built, reviewed, and packaged it from the stage
-specifications, with no steering during the submitted run. This file
-and `FACTORY.md` are the human-written parts, as the rules require.
+The service code is not hand-written. A band of four coding-agent
+seats in BAND Desktop plans, builds, reviews, and packages it from
+the stage specifications, with no steering during the submitted run.
+This file and `FACTORY.md` are the human-written parts, as the rules
+require.
 
 ## How to read this repository
 
